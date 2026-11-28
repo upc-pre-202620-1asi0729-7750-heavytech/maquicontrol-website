@@ -1,3 +1,5 @@
+/* DESIGN TOKENS */
+/* Core dark-theme palette, surface hierarchy, accent colors, and layout limits */
 :root {
     --bg: #0f1115;
     --surface: #171a20;
@@ -406,6 +408,7 @@ button:focus-visible {
 
 
 /* MACHINE */
+/* Pure-CSS excavator silhouette composed of positioned geometric blocks */
 
 .hero-visual {
     min-height: 470px;
@@ -1075,6 +1078,7 @@ button:focus-visible {
 
 
 /* TABLET */
+/* Collapse desktop navigation links and switch multi-column grids to 1-2 columns */
 
 @media (max-width: 1000px) {
 
@@ -1110,6 +1114,7 @@ button:focus-visible {
 
 
 /* MOBILE */
+/* Stack cards, actions, and footer columns vertically on small screens */
 
 @media (max-width: 700px) {
 
@@ -1251,6 +1256,7 @@ button:focus-visible {
 
 
 /* VIDEOS */
+/* Two-column card layout with 16:9 responsive iframe containers */
 
 .cards-grid.video-grid {
     grid-template-columns: repeat(2, 1fr);
